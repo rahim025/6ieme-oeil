@@ -12,7 +12,7 @@ env:
   # À augmenter (2, 3...) seulement quand tu changes une partie native :
   # nouvelle bibliothèque, permissions, ID d'application AdMob, icône...
   # Il faut alors compiler et réinstaller un nouvel APK.
-  RUNTIME_VERSION: "1"
+  RUNTIME_VERSION: "2"
 
 jobs:
   update:
