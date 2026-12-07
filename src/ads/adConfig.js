@@ -3,7 +3,7 @@ import { TestIds } from 'react-native-google-mobile-ads';
 // true = pubs de test de Google (aucun gain, aucun risque pour ton compte).
 // Passe à false seulement quand AdMob a approuvé l'appli et que tu as rempli
 // les deux ID ci-dessous.
-export const USE_TEST_ADS = true;
+export const USE_TEST_ADS = false;
 
 // ID de tes blocs AdMob (format ca-app-pub-XXXX/YYYY).
 // Crée un bloc « Bannière » et un bloc « Interstitiel » dans AdMob.
