@@ -1,10 +1,12 @@
+// Thème « Six Yeux » : nuit profonde + bleu cyan lumineux (noms de clés conservés).
 export const COLORS = {
-  emerald: '#059669',
-  emeraldDark: '#047857',
-  emeraldSoft: '#D1FAE5',
-  bg: '#F3F4F2',
-  card: '#FFFFFF',
-  textDark: '#1F2937',
-  textMuted: '#6B7280',
-  border: '#E5E7EB',
+  emerald: '#22D3EE',
+  emeraldDark: '#0EA5E9',
+  emeraldSoft: '#0B2A44',
+  bg: '#070B1A',
+  card: '#0F1630',
+  textDark: '#E8F1FF',
+  textMuted: '#8FA3C7',
+  border: '#1E2A52',
+  violet: '#7C5CFF',
 };
