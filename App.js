@@ -43,7 +43,7 @@ export default function App() {
     <SafeAreaProvider>
       <BrowserProvider>
         <NavigationContainer>
-          <StatusBar style="dark" />
+          <StatusBar style="light" />
           <Stack.Navigator
             initialRouteName="Browser"
             screenOptions={{ headerShown: false, animation: 'fade' }}

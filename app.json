@@ -4,21 +4,21 @@
     "slug": "sixieme-oeil",
     "version": "1.0.0",
     "orientation": "portrait",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "assetBundlePatterns": [
       "**/*"
     ],
     "splash": {
       "image": "./assets/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#F3F4F2"
+      "backgroundColor": "#070B1A"
     },
     "android": {
       "package": "com.rahim025.sixiemeoeil",
       "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#059669"
+        "backgroundColor": "#070B1A"
       }
     },
     "ios": {
