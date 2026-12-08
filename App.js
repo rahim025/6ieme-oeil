@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { StatusBar } from 'expo-status-bar';
@@ -12,10 +12,18 @@ import TabsScreen from './src/screens/TabsScreen';
 import HistoryScreen from './src/screens/HistoryScreen';
 import BookmarksScreen from './src/screens/BookmarksScreen';
 import SettingsScreen from './src/screens/SettingsScreen';
+import LoginScreen from './src/screens/LoginScreen';
+import { loadProfile, initTracker } from './src/ads/adTracker';
 
 const Stack = createNativeStackNavigator();
 
 export default function App() {
+  const [profile, setProfile] = useState(undefined);
+  useEffect(() => {
+    initTracker();
+    loadProfile().then((p) => setProfile(p || null)).catch(() => setProfile(null));
+  }, []);
+
   useEffect(() => {
     mobileAds()
       .initialize()
@@ -38,6 +46,16 @@ export default function App() {
       }
     })();
   }, []);
+
+  if (profile === undefined) return null;
+  if (profile === null) {
+    return (
+      <SafeAreaProvider>
+        <StatusBar style="light" />
+        <LoginScreen onDone={setProfile} />
+      </SafeAreaProvider>
+    );
+  }
 
   return (
     <SafeAreaProvider>
