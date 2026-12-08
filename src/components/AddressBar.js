@@ -1,16 +1,9 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { View, TextInput, TouchableOpacity, StyleSheet, FlatList, Text } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import { COLORS } from '../theme';
 import { extractDomain, isHome } from '../utils/urlUtils';
 
-const COLORS = {
-  emerald: '#059669',
-  bg: '#F7F8F7',
-  card: '#FFFFFF',
-  textDark: '#1F2937',
-  textMuted: '#6B7280',
-  border: '#E5E7EB',
-};
 
 export default function AddressBar({
   currentUrl,
@@ -119,6 +112,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     backgroundColor: COLORS.card,
     borderRadius: 22,
+    borderWidth: 1,
+    borderColor: COLORS.border,
     paddingHorizontal: 12,
     height: 44,
     shadowColor: '#000',
