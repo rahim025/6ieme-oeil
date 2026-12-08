@@ -5,6 +5,7 @@ import {
   INTERSTITIAL_EVERY_N_PAGES,
   INTERSTITIAL_MIN_GAP_MS,
 } from './adConfig';
+import { trackAd } from './adTracker';
 
 // Pub plein écran affichée rarement : toutes les N pages ET au plus
 // une fois toutes les quelques minutes. Jamais au démarrage de l'appli.
@@ -21,6 +22,7 @@ export function useInterstitial() {
     ad.addAdEventListener(AdEventType.LOADED, () => {
       loadedRef.current = true;
     });
+    ad.addAdEventListener(AdEventType.OPENED, () => trackAd('i'));
     ad.addAdEventListener(AdEventType.CLOSED, () => {
       lastShownRef.current = Date.now();
       load();

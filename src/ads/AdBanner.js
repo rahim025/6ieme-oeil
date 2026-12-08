@@ -3,6 +3,7 @@ import { View, Text, StyleSheet } from 'react-native';
 import { BannerAd, BannerAdSize } from 'react-native-google-mobile-ads';
 import { BANNER_UNIT_ID } from './adConfig';
 import { COLORS } from '../theme';
+import { trackAd } from './adTracker';
 
 export default function AdBanner() {
   const [failed, setFailed] = useState(false);
@@ -14,6 +15,7 @@ export default function AdBanner() {
       <BannerAd
         unitId={BANNER_UNIT_ID}
         size={BannerAdSize.ANCHORED_ADAPTIVE_BANNER}
+        onAdLoaded={() => trackAd('b')}
         onAdFailedToLoad={() => setFailed(true)}
       />
     </View>
